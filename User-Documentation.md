@@ -38,12 +38,14 @@ This is a web-based database application system that provides service to its cli
        click save to canfirm updates and cancel to terminate uopdate
    3.  user can detele his own photo by clicking the DELETE button
 * upload photo 
-  **upload one file**
-   1. chooing a file from the local computer by click CHOOSE FILE button
-   2. select the permision of the photo, it can be private, public, or be visible to a group
-   3. add information for a photo, you can level blank for the optional items.
-   4. click upload to upload your file to the database
-  **upload folder**
+
+    **upload one file**
+    1. chooing a file from the local computer by click CHOOSE FILE button
+    2. select the permision of the photo, it can be private, public, or be visible to a group
+    3. add information for a photo, you can level blank for the optional items.
+    4. click upload to upload your file to the database
+
+    **upload folder**
     Similar to upload one file, you can upload all the files in a folder
 Group
 Add new group:
