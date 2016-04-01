@@ -21,21 +21,22 @@ This is a web-based database application system that provides service to its cli
 
 **Manual for each module:** 
 * Register:  
-1. 1. First time user 
+   1. First time user 
    Under the form of Sign up now, you can sign up a new accout if you are 
     a new user. Fill in the blank about your personal information.  Click sign up to create the new account an sign in automatically.
-1. 2. Exsiting user
+   2. Exsiting user
    Fill in the username and password under login page to signin 
-All photos
-explore photo 
-1. all popular photoss is all photos except the private photos, ranked by the times viewed by different user.
-2. others users' photo;
-All the photo an user can view of other users, include the photo of the group and public photos
-Manage photo
-1.  user can manage all the photos of his own.
-2.  user can edit a photo by click the edit button. The user can edit the information of a photo
-click save to canfirm updates and cancel to terminate uopdate
-3.  user can detele his own photo by clicking the DELETE button
+* All photos
+  _explore photo_ 
+   1. all popular photoes:
+       is all photos except the private photos, ranked by the times viewed by different user.
+   2. others users' photo:
+      All the photo an user can view of other users, include the photo of the group and public photos
+   _Manage photo_
+   1.  user can manage all the photos of his own.
+   2.  user can edit a photo by click the edit button. The user can edit the information of a photo
+       click save to canfirm updates and cancel to terminate uopdate
+   3.  user can detele his own photo by clicking the DELETE button
 upload photo 
 upload one file:
 1. chooing a file from the local computer by click CHOOSE FILE button
