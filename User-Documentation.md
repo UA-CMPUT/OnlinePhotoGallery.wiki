@@ -1,4 +1,4 @@
-# **User Documentation**
+ **User Documentation**
 
 Bo Zhou, Baihong Qi, Yueran Sun
 
@@ -19,13 +19,13 @@ This is a web-based database application system that provides service to its cli
   tables needed for the application
 * Start the application by accessing index.php through the websever
 
-Manual for each module: 
-Register:  
+**Manual for each module:** 
+* Register:  
 1. First time user 
-Under the form of Sign up now, you can sign up a new accout if you are 
+  Under the form of Sign up now, you can sign up a new accout if you are 
 a new user. Fill in the blank about your personal information.  Click sign up to create the new account an sign in automatically.
-      2.     Exsiting user
-          Fill in the username and password under login page to signin 
+2. Exsiting user
+   Fill in the username and password under login page to signin 
 All photos
 explore photo 
 1. all popular photoss is all photos except the private photos, ranked by the times viewed by different user.
