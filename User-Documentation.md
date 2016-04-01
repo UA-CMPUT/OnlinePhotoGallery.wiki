@@ -1,4 +1,4 @@
-User Documentation
+# **User Documentation**
 
 Bo Zhou, Baihong Qi, Yueran Sun
 
