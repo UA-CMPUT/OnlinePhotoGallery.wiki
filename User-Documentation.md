@@ -35,10 +35,10 @@ This is a web-based database application system that provides service to its cli
        All the photo an user can view of other users, include the photo of the group and public photos
 
      **Manage photo**
-       1.  user can manage all the photos of his own.
-       2.  user can edit a photo by click the edit button. The user can edit the information of a photo
+        1.  user can manage all the photos of his own.
+        2.  user can edit a photo by click the edit button. The user can edit the information of a photo
             click save to canfirm updates and cancel to terminate uopdate
-       3.  user can detele his own photo by clicking the DELETE button
+        3.  user can detele his own photo by clicking the DELETE button
 * upload photo 
 
     **upload one file**
