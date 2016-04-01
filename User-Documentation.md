@@ -1,21 +1,23 @@
 User Documentation
-Bo Zhou, Baihong Qi, Yueran Sun
-Introduction:
-This is a web-based database application system that provides service to its clients for storing, sharing, and searching their photos. It has the following features:
-upload and store photos;
-enter and update the descriptive information for photos;
-specify the access privileges for your friends and/or public to share your photos;
-search for photos with given words and/or other specified conditions; and
-generate and display a data analysis report.
 
-Installation Guideline:
-Copy all .php  and .html files to the folder for the php enabled web server
-set These files have proper permission
-Make sure that the proper user and password for the oracle database is set in 
-            connDB.php
-Run the sql statement in user_tables.sql, this is  the sql statement to set up 
-tables needed for the application
-Start the application by accessing index.php through the websever
+Bo Zhou, Baihong Qi, Yueran Sun
+
+**Introduction:**
+This is a web-based database application system that provides service to its clients for storing, sharing, and searching their photos. It has the following features:
+* upload and store photos;
+* enter and update the descriptive information for photos;
+* specify the access privileges for your friends and/or public to share your photos;
+* search for photos with given words and/or other specified conditions; 
+* generate and display a data analysis report.
+
+**Installation Guideline:**
+* Copy all .php  and .html files to the folder for the php enabled web server
+* set These files have proper permission
+* Make sure that the proper user and password for the oracle database is set in 
+  connDB.php
+* Run the sql statement in user_tables.sql, this is  the sql statement to set up 
+  tables needed for the application
+* Start the application by accessing index.php through the websever
 
 Manual for each module: 
 Register:  
