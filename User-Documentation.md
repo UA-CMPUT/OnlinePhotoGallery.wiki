@@ -35,10 +35,10 @@ This is a web-based database application system that provides service to its cli
        All the photo an user can view of other users, include the photo of the group and public photos
 
      **Manage photo**
-     1.  user can manage all the photos of his own.
-     2.  user can edit a photo by click the edit button. The user can edit the information of a photo
-       click save to canfirm updates and cancel to terminate uopdate
-     3.  user can detele his own photo by clicking the DELETE button
+        1.  user can manage all the photos of his own.
+        2.  user can edit a photo by click the edit button. The user can edit the information of a photo
+            click save to canfirm updates and cancel to terminate uopdate
+        3.  user can detele his own photo by clicking the DELETE button
 * upload photo 
 
     **upload one file**
@@ -60,12 +60,16 @@ This is a web-based database application system that provides service to its cli
      3. user can add a notice for this frined optionally
      4. user can manage his own group, 	DELETE FROM FRIENDS, update a a friends notice.
      5. user can delete a whole group by DELETE THIS GROUP
+
 *  advance search
+
       user can search all the photos we can access to, including his own photo, photo of his group or public photo.
       1. you can search photo by a list of keyword and/or a time period
       2. the result can be rank by timestamp
       3. click SEARCH  for result
+
 * Data Analysis
+
       Admin can specify the user, subjects and time range.
       1. Admin can enter key words of user name to display number of image for specified user.
       2.  Admin can enter key words of  subject name to display number of image for specified subject.
