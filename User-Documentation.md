@@ -22,10 +22,10 @@ This is a web-based database application system that provides service to its cli
 **Manual for each module:** 
 * Register:  
 1. 1. First time user 
-1.   Under the form of Sign up now, you can sign up a new accout if you are 
-1. a new user. Fill in the blank about your personal information.  Click sign up to create the new account an sign in automatically.
+   Under the form of Sign up now, you can sign up a new accout if you are 
+    a new user. Fill in the blank about your personal information.  Click sign up to create the new account an sign in automatically.
 1. 2. Exsiting user
-1.    Fill in the username and password under login page to signin 
+   Fill in the username and password under login page to signin 
 All photos
 explore photo 
 1. all popular photoss is all photos except the private photos, ranked by the times viewed by different user.
